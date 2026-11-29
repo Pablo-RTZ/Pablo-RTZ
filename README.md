@@ -22,8 +22,9 @@
 
 | Repository | Description |
 | ---------- | ----------- |
-| [Numerical methods](https://github.com/Pablo-RTZ/num_methods) | Academic MatLab scripts ranging various areas of numerical methods. |
+| [Nonconvex regression](https://github.com/Pablo-RTZ/nonconvex_regression) | A repository on the use of non-convex norms to make outlier robust linear regression. |
 | [QMC option pricing](https://github.com/Pablo-RTZ/QMC_option_pricing) | QMC option pricing techniques under Black Scholes |
+| [SDE analysis](https://github.com/Pablo-RTZ/sde_analysis) | A from first principles derivation for the GBM SDE solution and its discretization. |
 | [GIF of life](https://github.com/Pablo-RTZ/GIF_of_life) | A CLI utility to export game of life simulations as a GIF |
 | [Predator-prey](https://github.com/Pablo-RTZ/predator-prey) | Predator-prey relationship modelling using numerical ODE solvers |
 
